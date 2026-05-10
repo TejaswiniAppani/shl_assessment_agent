@@ -1,0 +1,137 @@
+[
+    {
+        "name": "Java 8 (New)",
+        "url": "https://www.shl.com/products/product-catalog/view/java-8-new/",
+        "test_type": "K"
+    },
+    {
+        "name": "Core Java (Entry Level)",
+        "url": "https://www.shl.com/products/product-catalog/view/core-java-entry-level/",
+        "test_type": "K"
+    },
+    {
+        "name": "Java SE 8 Programmer",
+        "url": "https://www.shl.com/products/product-catalog/view/java-se-8-programmer/",
+        "test_type": "K"
+    },
+    {
+        "name": ".NET Framework 4.5",
+        "url": "https://www.shl.com/products/product-catalog/view/net-framework-4-5/",
+        "test_type": "K"
+    },
+    {
+        "name": ".NET XAML (New)",
+        "url": "https://www.shl.com/products/product-catalog/view/net-xaml-new/",
+        "test_type": "K"
+    },
+    {
+        "name": "Python Programming",
+        "url": "https://www.shl.com/products/product-catalog/view/python-programming/",
+        "test_type": "K"
+    },
+    {
+        "name": "SQL Server",
+        "url": "https://www.shl.com/products/product-catalog/view/sql-server/",
+        "test_type": "K"
+    },
+    {
+        "name": "JavaScript",
+        "url": "https://www.shl.com/products/product-catalog/view/javascript/",
+        "test_type": "K"
+    },
+    {
+        "name": "React Development",
+        "url": "https://www.shl.com/products/product-catalog/view/react-development/",
+        "test_type": "K"
+    },
+    {
+        "name": "Software Development Fundamentals",
+        "url": "https://www.shl.com/products/product-catalog/view/software-development-fundamentals/",
+        "test_type": "K"
+    },
+    {
+        "name": "Verify Interactive G+",
+        "url": "https://www.shl.com/products/product-catalog/view/verify-interactive-g-plus/",
+        "test_type": "A"
+    },
+    {
+        "name": "General Ability Test",
+        "url": "https://www.shl.com/products/product-catalog/view/general-ability-test/",
+        "test_type": "A"
+    },
+    {
+        "name": "Numerical Reasoning",
+        "url": "https://www.shl.com/products/product-catalog/view/numerical-reasoning/",
+        "test_type": "A"
+    },
+    {
+        "name": "Logical Reasoning",
+        "url": "https://www.shl.com/products/product-catalog/view/logical-reasoning/",
+        "test_type": "A"
+    },
+    {
+        "name": "Cognitive Ability Test",
+        "url": "https://www.shl.com/products/product-catalog/view/cognitive-ability-test/",
+        "test_type": "A"
+    },
+    {
+        "name": "OPQ32",
+        "url": "https://www.shl.com/products/product-catalog/view/opq32/",
+        "test_type": "P"
+    },
+    {
+        "name": "Occupational Personality Questionnaire",
+        "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire/",
+        "test_type": "P"
+    },
+    {
+        "name": "Workplace Personality Assessment",
+        "url": "https://www.shl.com/products/product-catalog/view/workplace-personality-assessment/",
+        "test_type": "P"
+    },
+    {
+        "name": "Leadership Assessment",
+        "url": "https://www.shl.com/products/product-catalog/view/leadership-assessment/",
+        "test_type": "P"
+    },
+    {
+        "name": "Communication Skills Assessment",
+        "url": "https://www.shl.com/products/product-catalog/view/communication-skills-assessment/",
+        "test_type": "P"
+    },
+    {
+        "name": "Stakeholder Management Assessment",
+        "url": "https://www.shl.com/products/product-catalog/view/stakeholder-management-assessment/",
+        "test_type": "P"
+    },
+    {
+        "name": "Administrative Professional - Short Form",
+        "url": "https://www.shl.com/products/product-catalog/view/administrative-professional-short-form/",
+        "test_type": "S"
+    },
+    {
+        "name": "Bank Administrative Assistant - Short Form",
+        "url": "https://www.shl.com/products/product-catalog/view/bank-administrative-assistant-short-form/",
+        "test_type": "S"
+    },
+    {
+        "name": "Bank Collections Agent - Short Form",
+        "url": "https://www.shl.com/products/product-catalog/view/bank-collections-agent-short-form/",
+        "test_type": "S"
+    },
+    {
+        "name": "Bank Operations Supervisor - Short Form",
+        "url": "https://www.shl.com/products/product-catalog/view/bank-operations-supervisor-short-form/",
+        "test_type": "S"
+    },
+    {
+        "name": "Bookkeeping, Accounting, Auditing Clerk Short Form",
+        "url": "https://www.shl.com/products/product-catalog/view/bookkeeping-accounting-auditing-clerk-short-form/",
+        "test_type": "S"
+    },
+    {
+        "name": "Branch Manager - Short Form",
+        "url": "https://www.shl.com/products/product-catalog/view/branch-manager-short-form/",
+        "test_type": "S"
+    }
+]
